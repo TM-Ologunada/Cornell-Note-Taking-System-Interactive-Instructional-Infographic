@@ -1,0 +1,2 @@
+# Cornell Note Taking System Interactive Instructional Infographic
+This project involved the end-to-end design and development of an interactive instructional infographic that teaches learners how to apply the Cornell Note-Taking System in real time. The goal was to create a concise, performance-oriented learning artifact that improves note organization, supports retrieval practice, and enhances long-term retention.
